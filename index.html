@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Job Application Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Job Application Tracker</h1>
+
+  <form id="application-form">
+    <input id="company-input" type="text" placeholder="Company" required />
+    <input id="position-input" type="text" placeholder="Position" required />
+    <input id="date-input" type="date" required />
+    <button type="submit">Add Application</button>
+  </form>
+
+  <div class="columns">
+
+  <div class="column">
+    <h2>Applied</h2>
+    <div id="applied-list"></div>
+  </div>
+
+  <div class="column">
+    <h2>Interview</h2>
+    <div id="interview-list"></div>
+  </div>
+
+  <div class="column">
+    <h2>Rejected</h2>
+    <div id="rejected-list"></div>
+  </div>
+
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
