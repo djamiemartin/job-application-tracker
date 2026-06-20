@@ -7,6 +7,7 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+
   <h1>Job Application Tracker</h1>
 
   <form id="application-form">
@@ -16,25 +17,48 @@
     <button type="submit">Add Application</button>
   </form>
 
+  <div class="stats">
+    <div class="stat-card">
+      <h3>Total</h3>
+      <p id="total-count">0</p>
+    </div>
+
+    <div class="stat-card">
+      <h3>Applied</h3>
+      <p id="applied-count">0</p>
+    </div>
+
+    <div class="stat-card">
+      <h3>Interview</h3>
+      <p id="interview-count">0</p>
+    </div>
+
+    <div class="stat-card">
+      <h3>Rejected</h3>
+      <p id="rejected-count">0</p>
+    </div>
+  </div>
+
   <div class="columns">
 
-  <div class="column">
-    <h2>Applied</h2>
-    <div id="applied-list"></div>
-  </div>
+    <div class="column">
+      <h2>Applied</h2>
+      <div id="applied-list"></div>
+    </div>
 
-  <div class="column">
-    <h2>Interview</h2>
-    <div id="interview-list"></div>
-  </div>
+    <div class="column">
+      <h2>Interview</h2>
+      <div id="interview-list"></div>
+    </div>
 
-  <div class="column">
-    <h2>Rejected</h2>
-    <div id="rejected-list"></div>
-  </div>
+    <div class="column">
+      <h2>Rejected</h2>
+      <div id="rejected-list"></div>
+    </div>
 
-</div>
+  </div>
 
   <script src="script.js"></script>
+
 </body>
 </html>
